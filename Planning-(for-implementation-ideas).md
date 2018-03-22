@@ -1,6 +1,6 @@
-General features to be added
+General features to be added -
 - Someone who has the course should have the **feature of uploading the syllabus and reviews** for that course. (Information about midterms, finals, assignments, grading, workload)
-
+- Improvise on the discussion forum.
 
 For course suggestion -
 - Get **keywords from course description and/or syllabus** to generate keywords for each course.
