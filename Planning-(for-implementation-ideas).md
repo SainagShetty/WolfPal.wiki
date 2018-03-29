@@ -7,3 +7,7 @@ For course suggestion -
 - Get a summary from the user stating area of interest, specialization and past work. Use NLP to **extract keywords from user summary**. Suggest courses from course catalog of NC State or MOOCs.
 - Take Resume as input. Do something similar to 1 to get the data and suggest courses accordingly.
 - Map user description keywords and course keywords to **suggest courses of interest.**
+
+Additional things -
+- Implementing Elasticsearch for keyword mapping
+- Topic modeling
